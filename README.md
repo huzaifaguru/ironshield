@@ -6,7 +6,7 @@ Team **Big Iron Brains** · IBM Z Datathon 2026 · Event code **SSF2026** · The
 
 **Team:** Syed Mohammad Huzaifa (lead) · Munawwer Khan · Shaikh Muhammad Zain · Abdul Akhir Saifullah
 
-🎬 **Demo video:** https://youtu.be/wgZrbunfb3k · 📊 **Pitch deck:** [docs/IronShield_Pitch_Deck.pdf](docs/IronShield_Pitch_Deck.pdf) · 🌐 **Live API on LinuxONE:** http://148.100.109.96:8000/docs
+🎬 **Demo video:** https://youtu.be/wgZrbunfb3k · 📊 **Pitch deck:** [docs/IronShield_Pitch_Deck.pdf](docs/IronShield_Pitch_Deck.pdf) · 🌐 **API on LinuxONE:** ran on LinuxONE Community Cloud during judging (now offline; the demo video shows it running)
 
 ---
 
@@ -45,7 +45,7 @@ Held-out "future" transactions (time-ordered split: 27,066 transactions, 342 fra
 | Throughput, single core | **~7,750 transactions/s** |
 
 Raw numbers: [`results/benchmark_s390x.json`](results/benchmark_s390x.json), [`results/model_metrics.json`](results/model_metrics.json).
-Live API on LinuxONE Community Cloud: `http://148.100.109.96:8000/docs` (available during judging).
+Live API on LinuxONE Community Cloud: `http://148.100.109.96:8000/docs` (online during judging, now offline).
 
 > The data is synthetic (see below), so these numbers show the system works end to end; real-bank performance would need real data.
 
