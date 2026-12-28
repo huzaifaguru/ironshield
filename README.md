@@ -6,7 +6,7 @@ Team **Big Iron Brains** · IBM Z Datathon 2026 · Event code **SSF2026** · The
 
 **Team:** Syed Mohammad Huzaifa (lead) · Munawwer Khan · Shaikh Muhammad Zain · Abdul Akhir Saifullah
 
-🎬 **Demo video:** https://youtu.be/wgZrbunfb3k · 📊 **Pitch deck:** [docs/IronShield_Pitch_Deck.pdf](docs/IronShield_Pitch_Deck.pdf) · 🌐 **API on LinuxONE:** ran on LinuxONE Community Cloud during judging (now offline; the demo video shows it running)
+🎬 **Demo video:** https://youtu.be/wgZrbunfb3k · 📊 **Pitch deck:** [docs/IronShield_Pitch_Deck.pdf](docs/IronShield_Pitch_Deck.pdf) · 🌐 **API on LinuxONE:** ran on LinuxONE Community Cloud during judging, now offline
 
 ---
 
